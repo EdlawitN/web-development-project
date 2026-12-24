@@ -3,87 +3,88 @@
     box-sizing: border-box;
 }
 
-html, body {
-    background-color: #111426;
-    color: #f1f1f8;
+html {
+    scroll-behavior: smooth;
+}
+
+body {
     margin: 0;
     font-family: Arial, sans-serif;
-    line-height: 1.6;
+    background-color: #fff4f0;
+    color: #292522;
 }
 
-h1, h2, h3 {
+/* HOMEPAGE HEADER */
+
+body:not(.inner-page) header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 8%;
+    background-color: transparent;
+    z-index: 2;
     color: white;
 }
 
-p, li {
-    color: #c5c8df;
+body:not(.inner-page) header h1 {
+    position: absolute;
+    top: 115px;
+    left: 12%;
+    font-size: 42px;
+    color: white;
 }
 
-header {
-    background-color: #191b35;
-    padding: 25px;
-    text-align: center;
+body:not(.inner-page) header p {
+    position: absolute;
+    top: 190px;
+    left: 12%;
+    font-size: 18px;
+    color: white;
 }
 
-header h1 {
-    font-size: 36px;
-}
-
-nav {
-    background-color: #222344;
+body:not(.inner-page) nav {
+    text-align: right;
     padding: 15px;
-    text-align: center;
-    border-radius: 10px;
-    margin-top: 15px;
 }
 
-nav a {
+body:not(.inner-page) nav a {
     color: white;
     text-decoration: none;
-    margin: 0 10px;
-    padding: 9px 13px;
-    border-radius: 6px;
-    display: inline-block;
+    margin-left: 20px;
+    font-weight: bold;
 }
 
-nav a:hover {
-    background-color: #8b5cf6;
-    color: white;
+body:not(.inner-page) nav a:hover {
+    color: #f2b99d;
 }
 
-main {
-    background-color: #111426;
-    padding: 20px;
-}
-
-main section {
-    background-color: #222344;
-    padding: 30px;
-    margin: 25px 0;
-    border-radius: 15px;
-    border: 1px solid #39365f;
-}
-
-main section h2 {
-    border-bottom: 2px solid #8b5cf6;
-    padding-bottom: 12px;
-}
-
-main section img {
-    max-width: 100%;
-    border-radius: 10px;
-}
+/* HOMEPAGE HERO */
 
 .welcome-section {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 35px;
-    padding: 40px;
+    position: relative;
+    width: 100%;
 }
 
-.welcome-text, .welcome-image {
-    flex: 1;
+.welcome-image {
+    width: 100%;
+    height: 620px;
+    position: relative;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.welcome-text {
+    position: absolute;
+    top: 230px;
+    left: 12%;
+    width: 450px;
+    color: white;
+    z-index: 1;
 }
 
 .welcome-text h2 {
@@ -92,149 +93,267 @@ main section img {
 
 .welcome-text p {
     font-size: 17px;
+    line-height: 1.7;
 }
 
-.welcome-image img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    border-radius: 12px;
-}
-
-.home-card, .guides-page {
-    background-color: #191b35;
-    padding: 30px;
-    margin: 25px 0;
-    border-radius: 12px;
-    border: 1px solid #35365c;
-}
-
-.home-card ul, .guides-page ul {
-    line-height: 1.8;
-}
-
-.explore-button,
-.explore-button:link,
-.explore-button:visited {
+.explore-button {
     display: inline-block;
-    background-color: #8b5cf6;
-    color: white;
-    padding: 12px 24px;
-    border-radius: 8px;
-    margin-top: 10px;
+    background-color: #f2b99d;
+    color: #292522;
     text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    margin-top: 15px;
+    font-weight: bold;
 }
 
 .explore-button:hover {
-    background-color: #6d3bd1;
+    background-color: #e79b79;
+}
+
+/* HOMEPAGE CONTENT */
+
+.home-card {
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.home-card h2 {
+    color: #513d35;
+}
+
+.home-card p,
+.home-card li {
+    color: #665b55;
+    line-height: 1.7;
+}
+
+/* INNER PAGE HEADER */
+
+.inner-page header {
+    position: relative;
+    background-color: #302720;
     color: white;
+    text-align: center;
+    padding: 20px;
 }
 
-#destinations img {
-    width: 300px;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 10px;
+.inner-page header h1 {
+    position: static;
+    font-size: 32px;
+    color: white;
+    margin: 10px 0;
 }
 
-table {
+.inner-page header p {
+    position: static;
+    color: white;
+    margin: 10px 0;
+}
+
+/* INNER PAGE NAVIGATION */
+
+.inner-page nav {
+    position: static;
+    background-color: #302720;
+    text-align: center;
+    padding: 15px;
+}
+
+.inner-page nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+.inner-page nav a:hover {
+    color: #f2b99d;
+}
+
+/* DESTINATIONS */
+
+.destination-section {
+    background-color: #fff0eb;
+    padding: 40px 5%;
+    text-align: center;
+}
+
+.destination-section h1 {
+    color: #513d35;
+}
+
+.destination-section > p {
+    color: #665b55;
+    line-height: 1.6;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.destination-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-5px);
+}
+
+.destination-card img {
     width: 100%;
-    border-collapse: collapse;
-    margin-top: 20px;
-    background-color: #222344;
+    height: 210px;
+    object-fit: cover;
 }
 
-th {
-    background-color: #302653;
-    color: white;
-    padding: 14px;
-    text-align: left;
+.destination-card h3 {
+    color: #513d35;
+    margin: 15px 10px 8px;
 }
 
-td {
-    padding: 14px;
-    border: 1px solid #393858;
-    color: #e2e2f0;
-    vertical-align: top;
+.destination-card p {
+    color: #665b55;
+    padding: 0 15px 20px;
+    line-height: 1.6;
 }
 
-tr:nth-child(even) {
-    background-color: #292746;
+/* TOUR GUIDES */
+
+.tourguide-section {
+    padding: 40px 5%;
+    background-color: #fff0eb;
+    text-align: center;
 }
 
-tr:nth-child(odd) {
-    background-color: #222344;
+.tourguide-section h1,
+.tourguide-section h2 {
+    color: #513d35;
 }
 
-table tr:hover {
-    background-color: #403566;
+.guide-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
 }
 
-table tr:hover td {
-    color: white;
+.guide-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
-input, textarea, select {
-    background-color: #191b35;
-    color: white;
-    border: 1px solid #62528c;
-    padding: 10px;
+.guide-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.guide-card h3 {
+    color: #513d35;
+}
+
+.guide-card p {
+    color: #665b55;
+    line-height: 1.6;
+    padding: 0 15px;
+}
+
+.guide-card a {
+    display: inline-block;
+    background-color: #f2b99d;
+    color: #292522;
+    padding: 10px 20px;
     border-radius: 6px;
+    text-decoration: none;
 }
 
-input:focus, textarea:focus, select:focus {
-    border: 2px solid #8b5cf6;
-    outline: none;
+.guide-card a:hover {
+    background-color: #e79b79;
 }
 
-button {
-    background-color: #8b5cf6;
-    color: white;
-    padding: 12px 22px;
-    border: none;
-    border-radius: 7px;
-    cursor: pointer;
-}
-
-button:hover {
-    background-color: #6d3bd1;
-}
+/* FOOTER */
 
 footer {
-    background-color: #191b35;
+    background-color: #302720;
+    color: white;
     text-align: center;
     padding: 20px;
     margin-top: 30px;
-    border-top: 1px solid #35365c;
 }
 
-@media (max-width: 700px) {
-    .welcome-section {
-        flex-direction: column;
-        padding: 20px;
+/* TABLET */
+
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
     }
 
-    .welcome-image img {
-        height: 250px;
+    .guide-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .welcome-text {
+        width: 65%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+    body:not(.inner-page) header h1 {
+        font-size: 28px;
+        top: 100px;
+    }
+
+    body:not(.inner-page) header p {
+        top: 155px;
+        font-size: 15px;
+    }
+
+    body:not(.inner-page) nav {
+        text-align: center;
+    }
+
+    body:not(.inner-page) nav a,
+    .inner-page nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .welcome-image {
+        height: 550px;
+    }
+
+    .welcome-text {
+        top: 220px;
+        left: 8%;
+        width: 84%;
     }
 
     .welcome-text h2 {
         font-size: 27px;
     }
 
-    nav a {
-        margin: 5px;
+    .card-container,
+    .guide-container {
+        grid-template-columns: 1fr;
     }
 
-    main {
-        padding: 10px;
-    }
-
-    table {
-        font-size: 13px;
-    }
-
-    th, td {
-        padding: 8px;
+    .home-card {
+        width: 92%;
     }
 }
