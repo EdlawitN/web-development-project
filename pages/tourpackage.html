@@ -1,34 +1,43 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tour Packages - Explore Ethiopia</title>
+    <title>Tour Packages - Discover Ethiopia</title>
+    <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+
+<body class="inner-page">
 
     <header>
-        <h1>Explore Ethiopia</h1>
+        <h1>Discover Ethiopia</h1>
         <p>Discover Ethiopia through our exciting tour packages.</p>
 
         <nav>
-            <a href="../index.html">Home</a> |
-            <a href="destinations.html">Destinations</a> |
-            <a href="tourguide.html">Tour Guides</a> |
-            <a href="tourpackage.html">Tour Packages</a> |
+            <a href="../index.html">Home</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="tourguide.html">Tour Guides</a>
+            <a href="tourpackage.html">Tour Packages</a>
             <a href="contact.html">Contact</a>
         </nav>
     </header>
 
     <main>
 
-        <section>
+        <section class="home-card">
             <h2>Choose Your Tour Package</h2>
+
+            <p>
+                Explore Ethiopia through carefully selected travel
+                experiences. Choose a package that matches your interests.
+            </p>
 
             <form action="contact.html" method="get">
 
                 <label for="package">Select a Tour Package:</label>
+                <br><br>
 
                 <select id="package" name="package" required>
                     <option value="">-- Choose a Package --</option>
@@ -40,11 +49,16 @@
                 <br><br>
 
                 <label for="visitors">Number of Visitors:</label>
-                <input type="number" id="visitors" name="visitors" min="1" required>
+                <br><br>
+
+                <input type="number" id="visitors" name="visitors"
+                    min="1" required>
 
                 <br><br>
 
                 <label for="date">Preferred Travel Date:</label>
+                <br><br>
+
                 <input type="date" id="date" name="date" required>
 
                 <br><br>
@@ -54,17 +68,17 @@
             </form>
         </section>
 
-        <section>
-            <h2>Explore Our Tour Packages</h2>
+        <section class="home-card">
+
+            <h2>Our Available Tour Packages</h2>
 
             <p>
                 Choose a travel package and discover the beauty,
                 history, and culture of Ethiopia.
             </p>
 
-            <h2>Our Available Tour Packages</h2>
-
             <table border="1">
+
                 <tr>
                     <th>Package</th>
                     <th>Duration</th>
@@ -120,18 +134,20 @@
                     </td>
                     <td>22,000 ETB</td>
                 </tr>
+
             </table>
 
             <p>
                 Note: All prices are sample estimates per person.
                 Actual costs may vary depending on travel dates and arrangements.
             </p>
+
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 Explore Ethiopia. All rights reserved.</p>
+        <p>&copy; 2026 Discover Ethiopia. All rights reserved.</p>
     </footer>
 
 </body>

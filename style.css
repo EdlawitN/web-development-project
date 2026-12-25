@@ -357,3 +357,120 @@ footer {
         width: 92%;
     }
 }
+
+/* TOUR PACKAGES PAGE */
+
+.inner-page main .home-card {
+    overflow-x: auto;
+}
+
+/* BOOKING FORM */
+
+.inner-page form {
+    margin-top: 25px;
+}
+
+.inner-page form label {
+    display: inline-block;
+    color: #513d35;
+    font-weight: bold;
+}
+
+.inner-page form select,
+.inner-page form input[type="number"],
+.inner-page form input[type="date"] {
+    width: 100%;
+    max-width: 450px;
+    padding: 12px;
+    border: 1px solid #d8c5bb;
+    border-radius: 6px;
+    background-color: #fffaf7;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.inner-page form select:focus,
+.inner-page form input:focus {
+    outline: none;
+    border-color: #e79b79;
+}
+
+.inner-page form input[type="submit"] {
+    background-color: #f2b99d;
+    color: #292522;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.inner-page form input[type="submit"]:hover {
+    background-color: #e79b79;
+}
+
+/* TOUR PACKAGES TABLE */
+
+.inner-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    background-color: white;
+    border: 1px solid #e5d5cd;
+}
+
+.inner-page table th {
+    background-color: #302720;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.inner-page table td {
+    padding: 15px;
+    color: #665b55;
+    border: 1px solid #e5d5cd;
+    line-height: 1.6;
+}
+
+.inner-page table tr:nth-child(even) {
+    background-color: #fff4f0;
+}
+
+.inner-page table ul {
+    padding-left: 20px;
+}
+
+/* MOBILE TOUR PACKAGES */
+
+@media (max-width: 550px) {
+
+    .inner-page table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    .inner-page form select,
+    .inner-page form input[type="number"],
+    .inner-page form input[type="date"] {
+        max-width: 100%;
+    }
+
+}
+
+/* TABLE ROW HOVER EFFECT */
+
+.inner-page table tr {
+    transition: background-color 0.3s ease;
+}
+
+.inner-page table tr:hover {
+    background-color: #f2b99d;
+}
+
+.inner-page table tr:hover td {
+    color: #292522;
+}
+
