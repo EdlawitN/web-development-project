@@ -1,4 +1,20 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* ROOT VARIABLES */
+
+:root {
+    --primary: #302720;
+    --secondary: #f2b99d;
+    --heading: #513d35;
+    --text: #665b55;
+    --background: #fff4f0;
+    --white: #ffffff;
+    --border: #d8c5bb;
+}
+
+/* GENERAL */
+
 * {
     box-sizing: border-box;
 }
@@ -10,467 +26,375 @@ html {
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #fff4f0;
-    color: #292522;
+    font-size: 1rem;
+    line-height: 1.6;
+    background-color: var(--background);
+    color: var(--text);
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif;
+    color: var(--heading);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* HEADER */
+
+header {
+    background-color: var(--primary);
+    color: var(--white);
+    text-align: center;
+    padding: 1.25rem;
+}
+
+header h1 {
+    color: var(--white);
+    margin: 0.5rem;
+}
+
+header p {
+    color: var(--white);
 }
 
 /* HOMEPAGE HEADER */
 
 body:not(.inner-page) header {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    padding: 20px 8%;
-    background-color: transparent;
-    z-index: 2;
-    color: white;
+    background-color: var(--primary);
+    padding: 1.5rem 1rem;
 }
 
 body:not(.inner-page) header h1 {
-    position: absolute;
-    top: 115px;
-    left: 12%;
-    font-size: 42px;
-    color: white;
+    font-size: 2rem;
 }
 
-body:not(.inner-page) header p {
-    position: absolute;
-    top: 190px;
-    left: 12%;
-    font-size: 18px;
-    color: white;
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: var(--primary);
 }
 
-body:not(.inner-page) nav {
-    text-align: right;
-    padding: 15px;
-}
-
-body:not(.inner-page) nav a {
+nav a {
     color: white;
     text-decoration: none;
-    margin-left: 20px;
     font-weight: bold;
+    transition: color 0.3s;
 }
 
-body:not(.inner-page) nav a:hover {
-    color: #f2b99d;
+nav a:hover,
+nav a:focus {
+    color: var(--secondary);
 }
 
 /* HOMEPAGE HERO */
 
 .welcome-section {
     position: relative;
-    width: 100%;
 }
 
 .welcome-image {
+    height: 38rem;
     width: 100%;
-    height: 620px;
-    position: relative;
 }
 
 .welcome-image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .welcome-text {
     position: absolute;
-    top: 230px;
+    top: 14rem;
     left: 12%;
-    width: 450px;
+    width: 28rem;
     color: white;
-    z-index: 1;
 }
 
 .welcome-text h2 {
-    font-size: 36px;
-}
-
-.welcome-text p {
-    font-size: 17px;
-    line-height: 1.7;
+    color: white;
+    font-size: 2.2rem;
 }
 
 .explore-button {
     display: inline-block;
-    background-color: #f2b99d;
-    color: #292522;
+    background-color: var(--secondary);
+    color: var(--primary);
     text-decoration: none;
-    padding: 12px 25px;
-    border-radius: 6px;
-    margin-top: 15px;
-    font-weight: bold;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.4rem;
+    margin-top: 1rem;
 }
 
-.explore-button:hover {
+.explore-button:hover,
+.explore-button:focus {
     background-color: #e79b79;
 }
 
 /* HOMEPAGE CONTENT */
 
 .home-card {
-    background-color: white;
-    margin: 30px auto;
-    padding: 30px;
-    width: 85%;
-    border-radius: 12px;
+    background-color: var(--white);
+    width: 90%;
+    max-width: 75rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 0.75rem;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-.home-card h2 {
-    color: #513d35;
-}
+/* DESTINATIONS AND TOUR GUIDES */
 
-.home-card p,
-.home-card li {
-    color: #665b55;
-    line-height: 1.7;
-}
-
-/* INNER PAGE HEADER */
-
-.inner-page header {
-    position: relative;
-    background-color: #302720;
-    color: white;
-    text-align: center;
-    padding: 20px;
-}
-
-.inner-page header h1 {
-    position: static;
-    font-size: 32px;
-    color: white;
-    margin: 10px 0;
-}
-
-.inner-page header p {
-    position: static;
-    color: white;
-    margin: 10px 0;
-}
-
-/* INNER PAGE NAVIGATION */
-
-.inner-page nav {
-    position: static;
-    background-color: #302720;
-    text-align: center;
-    padding: 15px;
-}
-
-.inner-page nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-weight: bold;
-}
-
-.inner-page nav a:hover {
-    color: #f2b99d;
-}
-
-/* DESTINATIONS */
-
-.destination-section {
+.destination-section,
+.tourguide-section {
+    max-width: 80rem;
+    margin: auto;
+    padding: 2.5rem 5%;
     background-color: #fff0eb;
-    padding: 40px 5%;
     text-align: center;
 }
 
-.destination-section h1 {
-    color: #513d35;
-}
-
-.destination-section > p {
-    color: #665b55;
-    line-height: 1.6;
-}
-
-.card-container {
+.card-container,
+.guide-container {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 25px;
-    margin-top: 30px;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
 }
 
-.destination-card {
-    background-color: white;
-    border-radius: 12px;
+.destination-card,
+.guide-card {
+    background-color: var(--white);
+    border-radius: 0.75rem;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s;
 }
 
-.destination-card:hover {
+.destination-card:hover,
+.guide-card:hover {
     transform: translateY(-5px);
 }
 
-.destination-card img {
+.destination-card img,
+.guide-card img {
     width: 100%;
-    height: 210px;
+    height: 13rem;
     object-fit: cover;
+    border-radius: 0.5rem;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
-.destination-card h3 {
-    color: #513d35;
-    margin: 15px 10px 8px;
+.destination-card h3,
+.guide-card h3 {
+    color: var(--heading);
 }
 
-.destination-card p {
-    color: #665b55;
-    padding: 0 15px 20px;
-    line-height: 1.6;
-}
-
-/* TOUR GUIDES */
-
-.tourguide-section {
-    padding: 40px 5%;
-    background-color: #fff0eb;
-    text-align: center;
-}
-
-.tourguide-section h1,
-.tourguide-section h2 {
-    color: #513d35;
-}
-
-.guide-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 25px;
-    margin-top: 30px;
+.destination-card p,
+.guide-card p {
+    padding: 0 1rem;
 }
 
 .guide-card {
-    background-color: white;
-    border-radius: 12px;
-    overflow: hidden;
-    padding-bottom: 20px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-}
-
-.guide-card img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-}
-
-.guide-card h3 {
-    color: #513d35;
-}
-
-.guide-card p {
-    color: #665b55;
-    line-height: 1.6;
-    padding: 0 15px;
+    padding-bottom: 1.25rem;
 }
 
 .guide-card a {
     display: inline-block;
-    background-color: #f2b99d;
-    color: #292522;
-    padding: 10px 20px;
-    border-radius: 6px;
+    background-color: var(--secondary);
+    color: var(--primary);
     text-decoration: none;
+    padding: 0.6rem 1.25rem;
+    border-radius: 0.4rem;
 }
 
-.guide-card a:hover {
+.guide-card a:hover,
+.guide-card a:focus {
     background-color: #e79b79;
+}
+
+/* FORMS */
+
+.inner-page form {
+    margin-top: 1.5rem;
+}
+
+.inner-page form label {
+    display: inline-block;
+    font-weight: bold;
+    color: var(--heading);
+    margin-bottom: 0.4rem;
+}
+
+.inner-page form input,
+.inner-page form select,
+.inner-page form textarea {
+    width: 100%;
+    max-width: 28rem;
+    padding: 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.4rem;
+    background-color: #fffaf7;
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.inner-page form textarea {
+    resize: vertical;
+}
+
+.inner-page form input:focus,
+.inner-page form select:focus,
+.inner-page form textarea:focus {
+    outline: none;
+    border-color: var(--secondary);
+}
+
+.inner-page form input[type="submit"] {
+    width: auto;
+    background-color: var(--secondary);
+    color: var(--primary);
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.inner-page form input[type="submit"]:hover,
+.inner-page form input[type="submit"]:focus {
+    background-color: #e79b79;
+}
+
+/* TABLE */
+
+.inner-page table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+    background-color: var(--white);
+}
+
+.inner-page table th {
+    background-color: var(--primary);
+    color: white;
+    padding: 1rem;
+    text-align: left;
+}
+
+.inner-page table td {
+    padding: 1rem;
+    border: 1px solid var(--border);
+}
+
+.inner-page table tr:nth-child(even) {
+    background-color: var(--background);
+}
+
+.inner-page table tr:hover {
+    background-color: var(--secondary);
+}
+
+/* INNER PAGE SECTIONS */
+
+.inner-page main section {
+    background-color: var(--white);
+    width: 90%;
+    max-width: 75rem;
+    margin: 2rem auto;
+    padding: 2rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 /* FOOTER */
 
 footer {
-    background-color: #302720;
+    background-color: var(--primary);
     color: white;
     text-align: center;
-    padding: 20px;
-    margin-top: 30px;
+    padding: 1.25rem;
+    margin-top: 2rem;
 }
 
 /* TABLET */
 
-@media (max-width: 900px) {
-    .card-container {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
+@media (min-width: 600px) {
+    .card-container,
     .guide-container {
         grid-template-columns: repeat(2, 1fr);
     }
+}
 
-    .welcome-text {
-        width: 65%;
+/* DESKTOP */
+
+@media (min-width: 900px) {
+    .card-container,
+    .guide-container {
+        grid-template-columns: repeat(3, 1fr);
     }
 }
 
 /* MOBILE */
 
-@media (max-width: 550px) {
-    body:not(.inner-page) header h1 {
-        font-size: 28px;
-        top: 100px;
+@media (max-width: 599px) {
+    header h1 {
+        font-size: 1.7rem;
     }
 
-    body:not(.inner-page) header p {
-        top: 155px;
-        font-size: 15px;
+    header p {
+        font-size: 0.9rem;
     }
 
-    body:not(.inner-page) nav {
-        text-align: center;
+    nav {
+        gap: 0.6rem;
+        padding: 0.8rem;
     }
 
-    body:not(.inner-page) nav a,
-    .inner-page nav a {
-        display: inline-block;
-        margin: 7px;
+    nav a {
+        font-size: 0.9rem;
     }
 
     .welcome-image {
-        height: 550px;
+        height: 34rem;
     }
 
     .welcome-text {
-        top: 220px;
+        top: 13rem;
         left: 8%;
         width: 84%;
     }
 
     .welcome-text h2 {
-        font-size: 27px;
+        font-size: 1.7rem;
     }
 
-    .card-container,
-    .guide-container {
-        grid-template-columns: 1fr;
-    }
-
-    .home-card {
+    .home-card,
+    .inner-page main section {
         width: 92%;
+        padding: 1.25rem;
     }
-}
-
-/* TOUR PACKAGES PAGE */
-
-.inner-page main .home-card {
-    overflow-x: auto;
-}
-
-/* BOOKING FORM */
-
-.inner-page form {
-    margin-top: 25px;
-}
-
-.inner-page form label {
-    display: inline-block;
-    color: #513d35;
-    font-weight: bold;
-}
-
-.inner-page form select,
-.inner-page form input[type="number"],
-.inner-page form input[type="date"] {
-    width: 100%;
-    max-width: 450px;
-    padding: 12px;
-    border: 1px solid #d8c5bb;
-    border-radius: 6px;
-    background-color: #fffaf7;
-    font-family: Arial, sans-serif;
-    font-size: 15px;
-}
-
-.inner-page form select:focus,
-.inner-page form input:focus {
-    outline: none;
-    border-color: #e79b79;
-}
-
-.inner-page form input[type="submit"] {
-    background-color: #f2b99d;
-    color: #292522;
-    padding: 12px 25px;
-    border: none;
-    border-radius: 6px;
-    font-size: 15px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.inner-page form input[type="submit"]:hover {
-    background-color: #e79b79;
-}
-
-/* TOUR PACKAGES TABLE */
-
-.inner-page table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 25px;
-    background-color: white;
-    border: 1px solid #e5d5cd;
-}
-
-.inner-page table th {
-    background-color: #302720;
-    color: white;
-    padding: 15px;
-    text-align: left;
-}
-
-.inner-page table td {
-    padding: 15px;
-    color: #665b55;
-    border: 1px solid #e5d5cd;
-    line-height: 1.6;
-}
-
-.inner-page table tr:nth-child(even) {
-    background-color: #fff4f0;
-}
-
-.inner-page table ul {
-    padding-left: 20px;
-}
-
-/* MOBILE TOUR PACKAGES */
-
-@media (max-width: 550px) {
 
     .inner-page table {
         display: block;
         overflow-x: auto;
-        white-space: nowrap;
     }
 
+    .inner-page form input,
     .inner-page form select,
-    .inner-page form input[type="number"],
-    .inner-page form input[type="date"] {
+    .inner-page form textarea {
         max-width: 100%;
     }
-
 }
-
-/* TABLE ROW HOVER EFFECT */
-
-.inner-page table tr {
-    transition: background-color 0.3s ease;
-}
-
-.inner-page table tr:hover {
-    background-color: #f2b99d;
-}
-
-.inner-page table tr:hover td {
-    color: #292522;
-}
-
